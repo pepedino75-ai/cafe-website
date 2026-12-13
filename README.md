@@ -1,6 +1,6 @@
-# Germaine café website
+# GT café website
 
-Static one-page site for Germaine, a neighbourhood café. Plain HTML and CSS: no build step, no dependencies.
+Static one-page site for GT, a neighbourhood café. Plain HTML and CSS: no build step, no dependencies.
 
 ## Pages
 
